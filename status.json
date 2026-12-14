@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-14 21:43 UTC",
+ "updated": "2026-12-14 21:53 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -8,9 +8,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2015 вид 09 № 327",
-   "decisions": 3755,
-   "other": 897
+   "at": "2015 вид 09 № 437",
+   "decisions": 3770,
+   "other": 900
   },
   {
    "court": "os_pernik",
@@ -219,8 +219,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 3755,
-   "other": 897
+   "decisions": 3770,
+   "other": 900
   },
   {
    "court": "os_pernik",

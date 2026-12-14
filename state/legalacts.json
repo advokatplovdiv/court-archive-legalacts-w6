@@ -1,12 +1,12 @@
 {
  "task": 0,
  "year_i": 4,
- "kind_i": 1,
- "n": 814,
- "misses": 21,
+ "kind_i": 2,
+ "n": 80,
+ "misses": 3,
  "done_tasks": [],
  "pause_until": 0,
- "cycle_reqs": 13,
+ "cycle_reqs": 933,
  "disc": 1,
  "blocked_runs": 0
 }

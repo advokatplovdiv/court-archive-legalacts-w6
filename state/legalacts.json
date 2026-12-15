@@ -1,14 +1,15 @@
 {
- "task": 1,
- "year_i": 6,
+ "task": 2,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
-  "os_ruse"
+  "os_ruse",
+  "os_pernik"
  ],
  "pause_until": 0,
- "cycle_reqs": 338,
+ "cycle_reqs": 710,
  "disc": 0,
  "blocked_runs": 0
 }

@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-15 20:47 UTC",
+ "updated": "2026-12-15 21:06 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -17,7 +17,7 @@
    "label": "ОС Перник",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2641,
    "other": 2129
@@ -27,9 +27,9 @@
    "label": "ОС Монтана",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2019 вид 05 № 1",
+   "decisions": 2,
    "other": 0
   },
   {
@@ -239,7 +239,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 2,
    "other": 0
   },
   {

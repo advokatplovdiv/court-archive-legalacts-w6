@@ -1,14 +1,14 @@
 {
  "task": 1,
  "year_i": 4,
- "kind_i": 0,
- "n": 629,
- "misses": 2,
+ "kind_i": 1,
+ "n": 275,
+ "misses": 7,
  "done_tasks": [
   "os_ruse"
  ],
  "pause_until": 0,
- "cycle_reqs": 21,
+ "cycle_reqs": 1160,
  "disc": 1,
  "blocked_runs": 0
 }

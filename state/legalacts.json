@@ -1,7 +1,7 @@
 {
  "task": 2,
- "year_i": 3,
- "kind_i": 2,
+ "year_i": 4,
+ "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -9,7 +9,7 @@
   "os_pernik"
  ],
  "pause_until": 0,
- "cycle_reqs": 633,
+ "cycle_reqs": 1021,
  "disc": 0,
  "blocked_runs": 0
 }

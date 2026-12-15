@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 4,
  "kind_i": 1,
- "n": 382,
- "misses": 0,
+ "n": 407,
+ "misses": 14,
  "done_tasks": [
   "os_ruse"
  ],
- "pause_until": 1797344720.6085303,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 52,
  "disc": 1,
  "blocked_runs": 0
 }

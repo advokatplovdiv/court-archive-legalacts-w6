@@ -2,14 +2,14 @@
  "task": 2,
  "year_i": 4,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 112,
+ "misses": 1,
  "done_tasks": [
   "os_ruse",
   "os_pernik"
  ],
- "pause_until": 0,
- "cycle_reqs": 1021,
- "disc": 0,
+ "pause_until": 1797376319.6662874,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0
 }

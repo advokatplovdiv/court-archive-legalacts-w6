@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 0,
  "kind_i": 0,
- "n": 149,
- "misses": 0,
+ "n": 435,
+ "misses": 1,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
   "os_montana"
  ],
- "pause_until": 1797389097.6689444,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 463,
  "disc": 1,
  "blocked_runs": 0
 }

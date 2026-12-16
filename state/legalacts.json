@@ -1,7 +1,7 @@
 {
  "task": 3,
  "year_i": 2,
- "kind_i": 0,
+ "kind_i": 1,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -10,7 +10,7 @@
   "os_montana"
  ],
  "pause_until": 0,
- "cycle_reqs": 287,
+ "cycle_reqs": 1312,
  "disc": 0,
  "blocked_runs": 0
 }

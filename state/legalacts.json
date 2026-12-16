@@ -1,16 +1,16 @@
 {
  "task": 3,
- "year_i": 0,
+ "year_i": 1,
  "kind_i": 0,
- "n": 435,
- "misses": 1,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
   "os_montana"
  ],
  "pause_until": 0,
- "cycle_reqs": 463,
- "disc": 1,
+ "cycle_reqs": 1130,
+ "disc": 0,
  "blocked_runs": 0
 }

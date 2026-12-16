@@ -10,14 +10,10 @@
   "os_montana"
  ],
  "pause_until": 0,
- "cycle_reqs": 852,
+ "cycle_reqs": 861,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   2,
-   2016
-  ],
   [
    2,
    2015
@@ -119,6 +115,11 @@
    },
    "2017": {
     "probed": 41,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2016": {
+    "probed": 3,
     "found_cases": 0,
     "acts": 0
    }

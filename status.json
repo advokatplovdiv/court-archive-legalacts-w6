@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-16 01:30 UTC",
+ "updated": "2026-12-16 02:20 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -27,7 +27,7 @@
    "label": "ОС Монтана",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 489,
    "other": 324
@@ -37,9 +37,9 @@
    "label": "АС Бургас",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 05 № 1",
+   "decisions": 1,
    "other": 0
   },
   {
@@ -249,7 +249,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 1,
    "other": 0
   },
   {

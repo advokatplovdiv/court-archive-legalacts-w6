@@ -9,8 +9,8 @@
   "os_pernik",
   "os_montana"
  ],
- "pause_until": 1797416223.5462677,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 391,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
@@ -107,9 +107,9 @@
     "acts": 14
    },
    "2016": {
-    "probed": 465,
-    "found_cases": 4,
-    "acts": 4
+    "probed": 594,
+    "found_cases": 7,
+    "acts": 9
    }
   }
  },
@@ -2567,5 +2567,5 @@
    427
   ]
  ],
- "gi": 465
+ "gi": 594
 }

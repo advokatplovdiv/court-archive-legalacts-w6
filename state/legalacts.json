@@ -1,20 +1,25 @@
 {
  "task": 4,
- "year_i": 2,
- "kind_i": 1,
- "n": 39,
- "misses": 2,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
   "os_montana",
   "as_burgas"
  ],
- "pause_until": 1797474222.5030606,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 123,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2018
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {

@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-17 10:11 UTC",
+ "updated": "2026-12-17 10:42 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -47,7 +47,7 @@
    "label": "АдмС Стара Загора",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2523,
    "other": 1673
@@ -57,10 +57,10 @@
    "label": "РС Русе",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 01 № 448",
+   "decisions": 103,
+   "other": 29
   },
   {
    "court": "rs_blagoevgrad",
@@ -249,8 +249,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 103,
+   "other": 29
   },
   {
    "court": "rs_blagoevgrad",

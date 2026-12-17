@@ -2,8 +2,8 @@
  "task": 5,
  "year_i": 1,
  "kind_i": 0,
- "n": 981,
- "misses": 6,
+ "n": 1264,
+ "misses": 1,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -12,7 +12,7 @@
   "adms_stara_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 433,
+ "cycle_reqs": 1017,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

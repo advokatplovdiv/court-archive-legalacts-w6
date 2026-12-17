@@ -2,7 +2,7 @@
  "task": 4,
  "year_i": 5,
  "kind_i": 0,
- "n": 1,
+ "n": 168,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -11,8 +11,8 @@
   "as_burgas"
  ],
  "pause_until": 0,
- "cycle_reqs": 420,
- "disc": 0,
+ "cycle_reqs": 1107,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,

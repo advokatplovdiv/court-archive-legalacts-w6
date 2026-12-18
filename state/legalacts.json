@@ -2,7 +2,7 @@
  "task": 5,
  "year_i": 1,
  "kind_i": 0,
- "n": 6911,
+ "n": 7147,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -12,7 +12,7 @@
   "adms_stara_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 411,
+ "cycle_reqs": 919,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-21 05:48 UTC",
+ "updated": "2026-12-21 06:20 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -58,8 +58,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2015 вид 01 № 3491",
-   "decisions": 11212,
+   "at": "2015 вид 01 № 3835",
+   "decisions": 11244,
    "other": 261
   },
   {
@@ -249,7 +249,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 11212,
+   "decisions": 11244,
    "other": 261
   },
   {

@@ -1,9 +1,9 @@
 {
  "task": 6,
  "year_i": 1,
- "kind_i": 0,
- "n": 2939,
- "misses": 111,
+ "kind_i": 1,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -13,8 +13,8 @@
   "rs_ruse"
  ],
  "pause_until": 0,
- "cycle_reqs": 536,
- "disc": 1,
+ "cycle_reqs": 1318,
+ "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,

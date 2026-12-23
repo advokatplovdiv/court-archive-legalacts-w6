@@ -2,7 +2,7 @@
  "task": 6,
  "year_i": 4,
  "kind_i": 0,
- "n": 2762,
+ "n": 2977,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -13,7 +13,7 @@
   "rs_ruse"
  ],
  "pause_until": 0,
- "cycle_reqs": 383,
+ "cycle_reqs": 888,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-24 03:17 UTC",
+ "updated": "2026-12-24 03:48 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -67,7 +67,7 @@
    "label": "РС Благоевград",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 5040,
    "other": 0
@@ -77,9 +77,9 @@
    "label": "РС Дупница",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 454",
+   "decisions": 48,
    "other": 0
   },
   {
@@ -199,7 +199,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 48,
    "other": 0
   },
   {

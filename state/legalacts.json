@@ -1,20 +1,21 @@
 {
- "task": 6,
- "year_i": 6,
+ "task": 7,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 454,
+ "misses": 21,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
   "os_montana",
   "as_burgas",
   "adms_stara_zagora",
-  "rs_ruse"
+  "rs_ruse",
+  "rs_blagoevgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 555,
- "disc": 0,
+ "cycle_reqs": 1087,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -243,12 +244,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2020,
-   "02"
-  ]
- ],
- "vi": 1
+ }
 }

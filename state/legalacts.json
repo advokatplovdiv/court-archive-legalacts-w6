@@ -13,7 +13,7 @@
   "rs_ruse"
  ],
  "pause_until": 0,
- "cycle_reqs": 443,
+ "cycle_reqs": 555,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -243,5 +243,12 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "02"
+  ]
+ ],
+ "vi": 1
 }

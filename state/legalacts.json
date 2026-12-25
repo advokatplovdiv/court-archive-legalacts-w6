@@ -2,7 +2,7 @@
  "task": 7,
  "year_i": 2,
  "kind_i": 1,
- "n": 1,
+ "n": 320,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -14,8 +14,8 @@
   "rs_blagoevgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 379,
- "disc": 0,
+ "cycle_reqs": 989,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,

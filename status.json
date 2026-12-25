@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-25 20:33 UTC",
+ "updated": "2026-12-25 21:04 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -78,28 +78,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 02 № 73",
-   "decisions": 3200,
-   "other": 0
-  },
-  {
-   "court": "rs_kardzhali",
-   "label": "РС Кърджали",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_razlog",
-   "label": "РС Разлог",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "at": "2016 вид 02 № 316",
+   "decisions": 3251,
    "other": 0
   },
   {
@@ -199,7 +179,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 3200,
+   "decisions": 3251,
    "other": 0
   },
   {

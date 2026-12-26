@@ -2,8 +2,8 @@
  "task": 8,
  "year_i": 1,
  "kind_i": 0,
- "n": 1550,
- "misses": 41,
+ "n": 1714,
+ "misses": 9,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -14,8 +14,8 @@
   "rs_blagoevgrad",
   "rs_dupnitsa"
  ],
- "pause_until": 1798294585.1311903,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 339,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

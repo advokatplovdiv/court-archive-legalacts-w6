@@ -1,9 +1,9 @@
 {
- "task": 8,
- "year_i": 6,
+ "task": 9,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 423,
+ "misses": 9,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -12,11 +12,12 @@
   "adms_stara_zagora",
   "rs_ruse",
   "rs_blagoevgrad",
-  "rs_dupnitsa"
+  "rs_dupnitsa",
+  "rs_nova_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 320,
- "disc": 0,
+ "cycle_reqs": 872,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,

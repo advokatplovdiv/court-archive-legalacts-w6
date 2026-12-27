@@ -19,12 +19,7 @@
  "cycle_reqs": 1304,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   9,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {
@@ -310,6 +305,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "rs_svilengrad": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0

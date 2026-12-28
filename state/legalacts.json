@@ -2,7 +2,7 @@
  "task": 9,
  "year_i": 3,
  "kind_i": 1,
- "n": 299,
+ "n": 635,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -16,7 +16,7 @@
   "rs_nova_zagora"
  ],
  "pause_until": 0,
- "cycle_reqs": 487,
+ "cycle_reqs": 1078,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

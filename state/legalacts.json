@@ -1,9 +1,9 @@
 {
  "task": 9,
- "year_i": 5,
- "kind_i": 1,
- "n": 1104,
- "misses": 6,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -15,11 +15,16 @@
   "rs_dupnitsa",
   "rs_nova_zagora"
  ],
- "pause_until": 1798453314.2313225,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 529,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   9,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {

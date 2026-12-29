@@ -2,7 +2,7 @@
  "task": 11,
  "year_i": 2,
  "kind_i": 0,
- "n": 935,
+ "n": 1112,
  "misses": 3,
  "done_tasks": [
   "os_ruse",
@@ -17,8 +17,8 @@
   "rs_svilengrad",
   "rs_aytos"
  ],
- "pause_until": 1798572625.711134,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 404,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

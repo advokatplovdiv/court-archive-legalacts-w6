@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-29 10:42 UTC",
+ "updated": "2026-12-29 11:12 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -107,7 +107,7 @@
    "label": "РС Айтос",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2173,
    "other": 0
@@ -117,9 +117,9 @@
    "label": "РС Свищов",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 430",
+   "decisions": 39,
    "other": 0
   },
   {
@@ -239,7 +239,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 39,
    "other": 0
   },
   {

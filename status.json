@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-30 11:10 UTC",
+ "updated": "2026-12-30 11:40 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -117,7 +117,7 @@
    "label": "РС Свищов",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1741,
    "other": 0
@@ -127,9 +127,9 @@
    "label": "РС Левски",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 449",
+   "decisions": 86,
    "other": 0
   },
   {
@@ -249,7 +249,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 86,
    "other": 0
   },
   {

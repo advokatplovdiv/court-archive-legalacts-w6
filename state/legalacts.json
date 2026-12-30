@@ -1,9 +1,9 @@
 {
  "task": 12,
- "year_i": 3,
- "kind_i": 1,
- "n": 655,
- "misses": 97,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -18,11 +18,16 @@
   "rs_aytos",
   "rs_svishtov"
  ],
- "pause_until": 1798674565.04776,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 106,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   12,
+   2017
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {

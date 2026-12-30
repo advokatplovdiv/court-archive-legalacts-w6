@@ -1,7 +1,7 @@
 {
  "task": 12,
- "year_i": 0,
- "kind_i": 1,
+ "year_i": 1,
+ "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -19,10 +19,15 @@
   "rs_svishtov"
  ],
  "pause_until": 0,
- "cycle_reqs": 405,
+ "cycle_reqs": 1017,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   12,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {

@@ -2,7 +2,7 @@
  "task": 13,
  "year_i": 5,
  "kind_i": 0,
- "n": 230,
+ "n": 381,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -19,8 +19,8 @@
   "rs_svishtov",
   "rs_levski"
  ],
- "pause_until": 0,
- "cycle_reqs": 1057,
+ "pause_until": 1798756067.5294914,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

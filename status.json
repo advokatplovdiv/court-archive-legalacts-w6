@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2026-12-31 06:42 UTC",
+ "updated": "2026-12-31 07:08 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -127,7 +127,7 @@
    "label": "РС Левски",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1766,
    "other": 0
@@ -137,9 +137,9 @@
    "label": "РС Оряхово",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 384",
+   "decisions": 27,
    "other": 0
   },
   {
@@ -259,7 +259,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 27,
    "other": 0
   },
   {

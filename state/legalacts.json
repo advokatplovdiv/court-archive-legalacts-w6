@@ -1,8 +1,8 @@
 {
  "task": 13,
- "year_i": 3,
- "kind_i": 1,
- "n": 363,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_ruse",
@@ -19,11 +19,16 @@
   "rs_svishtov",
   "rs_levski"
  ],
- "pause_until": 1798740147.630506,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 531,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   13,
+   2017
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {

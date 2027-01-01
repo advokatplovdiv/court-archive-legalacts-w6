@@ -2,8 +2,8 @@
  "task": 15,
  "year_i": 0,
  "kind_i": 0,
- "n": 3797,
- "misses": 18,
+ "n": 4066,
+ "misses": 48,
  "done_tasks": [
   "os_ruse",
   "os_pernik",
@@ -22,7 +22,7 @@
   "rs_kotel"
  ],
  "pause_until": 0,
- "cycle_reqs": 479,
+ "cycle_reqs": 1039,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],

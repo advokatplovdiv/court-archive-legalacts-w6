@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w6",
- "updated": "2027-01-01 14:33 UTC",
+ "updated": "2027-01-01 14:53 UTC",
  "tasks": [
   {
    "court": "os_ruse",
@@ -65,7 +65,7 @@
    "state": "готово",
    "at": "",
    "from": "",
-   "decisions": 12244,
+   "decisions": 12306,
    "other": 261
   },
   {
@@ -161,7 +161,7 @@
    "label": "РС Котел",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "from": "",
    "decisions": 607,
@@ -172,10 +172,10 @@
    "label": "РС Русе",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2014 вид 01 № 188",
    "from": "",
-   "decisions": 12244,
+   "decisions": 12306,
    "other": 261
   },
   {

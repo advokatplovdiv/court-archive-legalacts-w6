@@ -24,12 +24,7 @@
  "cycle_reqs": 637,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   14,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_ruse": {
@@ -475,6 +470,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "rs_kotel": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
